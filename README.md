@@ -1,1 +1,5 @@
-# latihan-git-1
+# Aplikasi-Login
+
+1. Memasukkan nama, email, dan password
+2. Memvalidasi masukan.
+3. Menampilkan halaman beranda.
